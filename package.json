@@ -1,0 +1,21 @@
+{
+  "name": "studymentor",
+  "version": "1.0.0",
+  "description": "AI study mentor: one student, one mentor, one task at a time.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js",
+    "test": "node --test test/e2e.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "web-push": "^4.0.0"
+  }
+}
